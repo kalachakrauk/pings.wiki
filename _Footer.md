@@ -1,1 +1,1 @@
-# pings WiKi
+# Pings WiKi
